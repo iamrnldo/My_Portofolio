@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowDown, Github, Linkedin, Mail, Sparkles } from "lucide-react";
-import logo2 from "../img/logo3.png";
+import logo2 from "../img/profile.jpg";
 const techStack = [
   {
     name: "React",
