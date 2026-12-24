@@ -7,6 +7,7 @@ import siketan from "../img/siketan.png";
 import pln from "../img/pln.png";
 import attendance from "../img/attendance.png";
 import game from "../img/game.png";
+import pacelab from "../img/pacelab.jpg";
 
 interface Project {
   title: string;
@@ -20,6 +21,17 @@ interface Project {
 }
 
 const projects: Project[] = [
+  {
+    title: "PaceLab — Running Pace Calculator",
+    description:
+      "A live running-tools platform with pace, split, and VCR calculators, race-time prediction, and training-zone analysis for athletes.",
+    tech: ["React", "Vite", "Tailwind CSS", "Node.js", "Express", "PostgreSQL"],
+    color: "from-blue-500 to-cyan-500",
+    accent: "bg-blue-400",
+    image: pacelab,
+    github: "https://github.com/iamrnldo/pace-lab",
+    demo: "https://pacelab.my.id/",
+  },
   {
     title: "WebGIS Mapping System",
     description:
